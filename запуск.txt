@@ -1,0 +1,15 @@
+http://127.0.0.1:8000/docs
+
+сервер
+cd C:\Users\desktop\Downloads\IS24_V4_SchoolSchedule_Ready\IS24_V4_SchoolSchedule\backend
+pip install -r requirements.txt
+python -m uvicorn main:app --host 0.0.0.0 --port 8000
+
+приложение
+cd C:\Users\desktop\Downloads\IS24_V4_SchoolSchedule_Ready\IS24_V4_SchoolSchedule\desktop_client
+python desktop_app.py
+
+перезапуск
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse --remove-all
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse tcp:8000 tcp:8000
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" reverse --list

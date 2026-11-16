@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+.idea/
+.gradle/
+build/
+local.properties
+*.iml
